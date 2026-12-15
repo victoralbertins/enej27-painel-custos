@@ -3,7 +3,7 @@
     "moeda": "BRL",
     "destino": "REC",
     "evento": "ENEJ 27",
-    "atualizado_em": "2026-12-07",
+    "atualizado_em": "2026-12-15",
     "fonte": "tools/gerar_cotacoes.py",
     "fontes": [
       {
